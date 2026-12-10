@@ -9,12 +9,12 @@ jobs:
   docs:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v2
+    - uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2
       with:
         ref: master
 
     - name: Render terraform docs inside the README.md and push changes back to pushed branch
-      uses: DNXLabs/terraform-docs@v1.0.0
+      uses: DNXLabs/terraform-docs@f6b9e5b3bdda158eec59b41918e8d0a7d015e8ed # v1.0.0
       with:
         tf_docs_working_dir: .
         tf_docs_output_file: README.md
