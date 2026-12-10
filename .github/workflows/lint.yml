@@ -7,7 +7,7 @@ jobs:
     name: Lint
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@master
+      - uses: actions/checkout@61b9e3751b92087fd0b06925ba6dd6314e06f089 # master
       - name: TFLint
         uses: docker://wata727/tflint
 
@@ -17,7 +17,7 @@ jobs:
     container:
       image: hashicorp/terraform:latest
     steps:
-      - uses: actions/checkout@master
+      - uses: actions/checkout@61b9e3751b92087fd0b06925ba6dd6314e06f089 # master
       - run: terraform fmt --recursive -check=true
 
   validate:
@@ -26,7 +26,7 @@ jobs:
     container:
       image: hashicorp/terraform:latest
     steps:
-      - uses: actions/checkout@master
+      - uses: actions/checkout@61b9e3751b92087fd0b06925ba6dd6314e06f089 # master
       - name: Validate Code
         env:
           AWS_REGION: 'us-east-1'
@@ -52,7 +52,7 @@ jobs:
     container:
       image: hashicorp/terraform:0.12.0
     steps:
-      - uses: actions/checkout@master
+      - uses: actions/checkout@61b9e3751b92087fd0b06925ba6dd6314e06f089 # master
       - name: Validate Code
         env:
           AWS_REGION: 'us-east-1'
